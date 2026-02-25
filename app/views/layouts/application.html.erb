@@ -24,6 +24,18 @@
   </head>
 
   <body>
-    <%= yield %>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <%= link_to "Rails Yelp MVP", restaurants_path, class: "navbar-brand" %>
+    <div>
+      <%= link_to "All restaurants", restaurants_path, class: "btn btn-outline-primary me-2" %>
+      <%= link_to "Add restaurant", new_restaurant_path, class: "btn btn-primary" %>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <%= yield %>
+</div>
   </body>
 </html>
